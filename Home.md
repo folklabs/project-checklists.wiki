@@ -1,4 +1,1 @@
-# Welcome to this wiki for project-template!
-
-## Contents
-* Guidelines on how to post issues to this project's Github issue queue
+This wiki is for adding guides and notes on how we run projects and how to use this repo.
