@@ -1,4 +1,4 @@
-[ ] Content audit
-[ ] Content model audit
-[ ] Testing
-[ ] Testing
+* [ ] Content audit
+* [ ] Content model audit
+* [ ] Testing
+* [ ] Testing
