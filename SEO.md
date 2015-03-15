@@ -10,3 +10,7 @@
 ## Drupal
 
 * Install modules: google_analytics, search404, metatag, global_redirect, redirect, xmlsitemap, site_map.
+
+### Reference
+
+* http://www.amazeelabs.com/en/blog/drupal-seo-checklist-2013
