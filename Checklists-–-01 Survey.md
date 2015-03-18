@@ -19,3 +19,5 @@
 * [ ] Create Priority Features Matrix based on Competitor Analysis
 * [ ] Define a Theory of Change & Test as many project Assumptions as possible
 * [ ] Duplicate & populate Monitoring & Evaluation plan template
+* [ ] Capture user stories into Github
+* [ ] Check user stories cover every page and listing page on site
