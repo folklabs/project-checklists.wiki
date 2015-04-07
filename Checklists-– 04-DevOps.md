@@ -1,3 +1,5 @@
+### Development
+* [ ] Identify modules or plugins needed
 * [ ] Review all roles and permissions to ensure all users have correct permissions and permission to grant other users correct permissions.
 * [ ] Verify client domain name(s) are registered and working
 * [ ] Functional requirements with examples
