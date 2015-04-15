@@ -18,3 +18,4 @@
 * [ ] Deploy new site to live
 * [ ] Send log in codes to client
 * [ ] Push new SEO to Google and other search engines
+* [ ] Check time zone configuration on server and in Drupal
