@@ -4,8 +4,9 @@
 * [ ] Integrate Twitter account into site.
 
 ## After going live
-On Pantheon, check dev and test sites are password protected. Check no live cached content refers back to dev/test.
+* [ ] On Pantheon, check dev and test sites are password protected.
+* [ ] Check no live cached content refers back to dev/test.
 
-# References
+## References
 
 * https://docs.acquia.com/articles/pre-launch-check-list
