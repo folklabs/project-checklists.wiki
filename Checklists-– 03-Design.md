@@ -23,3 +23,7 @@
 
 ### Theming
 * [ ] Convert Style Guide style code into Theme
+
+### Set up development environment
+* [ ] Install CSS Source Maps tech so sources of SASS code can be read in Chrome
+* [ ] Document development environment
