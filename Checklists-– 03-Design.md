@@ -11,6 +11,7 @@
 
 ### Interface and User Experience
 * [ ] Duplicate & populate Wireframe Layout List Template 1
+* [ ] Wireframe mobile layouts first then expand to tablet, then finally desktop
 * [ ] User test paper prototypes on 1–3 subjects
 * [ ] Develop Style Tiles
 * [ ] Decide on media query widths
