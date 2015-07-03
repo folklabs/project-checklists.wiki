@@ -10,7 +10,7 @@
 ### Functional implementation
 
 * [Drupal pre launch](https://github.com/folklabs/project-checklists/wiki/Drupal-pre-launch)
-
+* [Dev environment setup](https://github.com/folklabs/project-checklists/wiki/Dev-environment-setup)
 * [User testing]()
 * [System testing](https://github.com/folklabs/project-checklists/wiki/Website-testing)
 * [Accessibility checklist](https://github.com/folklabs/project-checklists/wiki/Accessibility-checklist)
