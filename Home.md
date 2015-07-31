@@ -109,8 +109,8 @@ Site map
 * [ ] Remove keyword phrases with are obviously not relevant or suffer from extremely low search counts
 * [ ] Determine which keyword phrases are already heavily targeted and identify areas of potentially competitive phrases
 * [ ] Compare number of searches each keyword phrase gets compared with its relevance and its competitiveness level to determine which phrases should be promoted
-* Install modules: google_analytics, search404, metatag, global_redirect, redirect, xmlsitemap, site_map.
-* seositecheckup.com <http://seositecheckup.com/>
+* [ ] Install modules: google_analytics, search404, metatag, global_redirect, redirect, xmlsitemap, site_map.
+* [ ] seositecheckup.com <http://seositecheckup.com/>
 
 ### Reference
 
