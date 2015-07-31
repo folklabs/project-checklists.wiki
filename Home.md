@@ -1,6 +1,7 @@
-Topic
+# ABOUT THIS WIKI
 * [ ] This wiki is for adding guides and notes on how we run projects and how to use this repo.
 * [ ] It is divide into sections which roughly map to the various phases of a project. Since we aim to work in an agile way, it cannot detail each sprint but, instead, aims to be a flight-check style list which can be used to ensure that all tasks which need to be done on a typical website project build have been addressed.
+
 ## 00 PROJECT SETUP
 * [ ] Set up project on GDrive
 * [ ] Set up project on Dropbox
@@ -13,6 +14,7 @@ Topic
 * [ ] Create / review client's Mission Statement
 * [ ] Create / review client's business analysis & SWOT
 * [ ] Create / review organisational strategy for end product
+
 ## 01 RESEARCH
 * [ ] Perform initial content and content model audit
 * [ ] Define user roles
@@ -42,6 +44,7 @@ Topic
 * [ ] Gather visual design inspiration
 * [ ] Use User Stories to define User Journeys
 * [ ] Use
+
 ## 02 ANALYSE
 * [ ] UX: Generate minimum number of User Personae based on new or existing customers
 * [ ] UX: Assign User Scenarios or Key User Goals & Tasks to relevant Personae
@@ -54,16 +57,20 @@ Topic
 * [ ] Create content migration instructions
 * [ ] Hold Folk Labs meeting to agree on what can actually be built
 * [ ] Define content & functionality & final Project Scope 1 comment
+
 ## 03 DESIGN
+
 ### Users
 * [ ] Define set of personae
 * [ ] Create matrix of user roles and permissions
+
 ### Information Architecture
 * [ ] Define Organisation Scheme (Taxonomy Vocabularies)
 * [ ] Define Content Categories (Taxonomies)
 * [ ] Define Category Labels (Taxonomy Terms)
 * [ ] Mockup site navigation with sitemap
 * [ ] Define URL path structures, menus, vocabularies, views, node reference
+
 ### Interface and User Experience
 * [ ] Duplicate & populate Wireframe Layout List Template 1
 * [ ] Wireframe mobile layouts first then expand to tablet, then finally desktop
@@ -72,14 +79,18 @@ Topic
 * [ ] Decide on media query widths
 * [ ] Use Style Tiles to create Visual Comps for key responsive screen sizes
 * [ ] Generate and document HTML Styleguide
+
 ### Site icons
 * [ ] Design site icon(s)
 * [ ] Generate all required site favicons and icons using realfavicongenerator.net <http://realfavicongenerator.net/>
+
 ### Theming
 * [ ] Convert Style Guide style code into Theme
+
 ### Set up development environment
 * [ ] Install CSS Source Maps tech so sources of SASS code can be read in Chrome
 * [ ] Document development environment
+
 ## 04 CONTENT & SEO
 Site map
 * Authenticate with Google
@@ -88,6 +99,7 @@ Site map
 * Submit XML sitemap to Bing
 * Check for broken links. [W3C Link Checker](validator.w3.org—checklink) <http://validator.w3.org/checklink)>
 * Track the site with Google Analytics
+
 ### SEO
 * [ ] Brainstorm Keyword Research
 * [ ] Categorise each specific Keyword Phrase into groups
@@ -99,14 +111,19 @@ Site map
 * [ ] Compare number of searches each keyword phrase gets compared with its relevance and its competitiveness level to determine which phrases should be promoted
 * Install modules: google_analytics, search404, metatag, global_redirect, redirect, xmlsitemap, site_map.
 * seositecheckup.com <http://seositecheckup.com/>
+
 ### Reference
+
 ### Tools
 * www.amazeelabs.com—drupal-seo-checklist-2013 <http://www.amazeelabs.com/en/blog/drupal-seo-checklist-2013>
+
 ### USER INTERFACE
+
 ### ADMIN CONFIGURATION
 Rewrite all admin site notification emails to be clear and usable
 
 ## GITHUB LABELS
+
 ### Category
 * ???spike / research needed
 * epic
@@ -116,6 +133,7 @@ Rewrite all admin site notification emails to be clear and usable
 * question
 * feature-request
 * help-request
+
 ### Phase
 * drupal
 * content / seo
@@ -124,6 +142,7 @@ Rewrite all admin site notification emails to be clear and usable
 * documentation
 * migration
 * launch / dev-ops
+
 ### Components/Features (epics)
 * f-admin
 * f-events
@@ -131,12 +150,14 @@ Rewrite all admin site notification emails to be clear and usable
 * f-notifications
 * f-user profiles
 * f-documentation
+
 ### As... user role (permissions not personae)
 * as-unauthenticated
 * as-authenticated
 * as-editor
 * as-admin
 * etc...
+
 ### Priority
 * p1-bug
 * p2-high
