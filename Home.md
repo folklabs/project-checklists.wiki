@@ -1,7 +1,7 @@
 Topic
 * [ ] This wiki is for adding guides and notes on how we run projects and how to use this repo.
 * [ ] It is divide into sections which roughly map to the various phases of a project. Since we aim to work in an agile way, it cannot detail each sprint but, instead, aims to be a flight-check style list which can be used to ensure that all tasks which need to be done on a typical website project build have been addressed.
-* [ ] ## 00 PROJECT SETUP
+## 00 PROJECT SETUP
 * [ ] Set up project on GDrive
 * [ ] Set up project on Dropbox
 * [ ] Set up project on Trello
@@ -13,7 +13,7 @@ Topic
 * [ ] Create / review client's Mission Statement
 * [ ] Create / review client's business analysis & SWOT
 * [ ] Create / review organisational strategy for end product
-* [ ] ## 01 RESEARCH
+## 01 RESEARCH
 * [ ] Perform initial content and content model audit
 * [ ] Define user roles
 * [ ] Define maximum of 3 personas which typify top priority user roles
@@ -42,7 +42,7 @@ Topic
 * [ ] Gather visual design inspiration
 * [ ] Use User Stories to define User Journeys
 * [ ] Use
-* [ ] ## 02 ANALYSE
+## 02 ANALYSE
 * [ ] UX: Generate minimum number of User Personae based on new or existing customers
 * [ ] UX: Assign User Scenarios or Key User Goals & Tasks to relevant Personae
 * [ ] UX: Flowchart User Journeys to achieve User Goals for each Personae
@@ -54,7 +54,7 @@ Topic
 * [ ] Create content migration instructions
 * [ ] Hold Folk Labs meeting to agree on what can actually be built
 * [ ] Define content & functionality & final Project Scope 1 comment
-* [ ] ## 03 DESIGN
+## 03 DESIGN
 ### Users
 * [ ] Define set of personae
 * [ ] Create matrix of user roles and permissions
@@ -80,14 +80,14 @@ Topic
 ### Set up development environment
 * [ ] Install CSS Source Maps tech so sources of SASS code can be read in Chrome
 * [ ] Document development environment
-* [ ] ## 04 CONTENT & SEO
+## 04 CONTENT & SEO
 Site map
-	Authenticate with Google
-	Submit XML sitemap to Google
-	Authenticate with Bing
-	Submit XML sitemap to Bing
-	Check for broken links. [W3C Link Checker](validator.w3.org—checklink) <http://validator.w3.org/checklink)>
-	Track the site with Google Analytics
+* Authenticate with Google
+* Submit XML sitemap to Google
+* Authenticate with Bing
+* Submit XML sitemap to Bing
+* Check for broken links. [W3C Link Checker](validator.w3.org—checklink) <http://validator.w3.org/checklink)>
+* Track the site with Google Analytics
 ### SEO
 * [ ] Brainstorm Keyword Research
 * [ ] Categorise each specific Keyword Phrase into groups
@@ -102,12 +102,12 @@ Site map
 ### Reference
 ### Tools
 * www.amazeelabs.com—drupal-seo-checklist-2013 <http://www.amazeelabs.com/en/blog/drupal-seo-checklist-2013>
-* [ ] USER INTERFACE
-* [ ] ADMIN CONFIGURATION
+### USER INTERFACE
+### ADMIN CONFIGURATION
 Rewrite all admin site notification emails to be clear and usable
 
-* [ ] GITHUB LABELS
-Category
+## GITHUB LABELS
+### Category
 * ???spike / research needed
 * epic
 * story
@@ -116,7 +116,7 @@ Category
 * question
 * feature-request
 * help-request
-Phase
+### Phase
 * drupal
 * content / seo
 * interface / ux
@@ -124,20 +124,20 @@ Phase
 * documentation
 * migration
 * launch / dev-ops
-Components/Features (epics)
+### Components/Features (epics)
 * f-admin
 * f-events
 * f-forums
 * f-notifications
 * f-user profiles
 * f-documentation
-As... user role (permissions not personae)
+### As... user role (permissions not personae)
 * as-unauthenticated
 * as-authenticated
 * as-editor
 * as-admin
 * etc...
-Priority
+### Priority
 * p1-bug
 * p2-high
 * p3-low
