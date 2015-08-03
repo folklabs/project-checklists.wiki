@@ -3,18 +3,24 @@
 * [ ] It is divide into sections which roughly map to the various phases of a project. Since we aim to work in an agile way, it cannot detail each sprint but, instead, aims to be a flight-check style list which can be used to ensure that all tasks which need to be done on a typical website project build have been addressed.
 
 ## 00 Project setup
+
+### Configure project management systems
 * [ ] Set up project on GDrive
 * [ ] Set up project on Dropbox
 * [ ] Set up project on Trello
 * [ ] Set up client and project budget on Harvest
-* [ ] Set up project on GitHub
 * [ ] Set up client and project on Crunch
-* [ ] Set up project on Pantheon / alternate dev platform
 * [ ] Duplicate & populate Work Estimate Template
 * [ ] Duplicate & populate Client Proposal Template
 * [ ] Create / review client's Mission Statement
 * [ ] Create / review client's business analysis & SWOT
 * [ ] Create / review organisational strategy for end product
+
+### Set up development environment
+* [ ] Set up project on Pantheon / alternate dev platform
+* [ ] Set up project on GitHub
+* [ ] Install CSS Source Maps tech so sources of SASS code can be read in Chrome
+* [ ] Document development environment
 
 ## 01 Research phase
 * [ ] Perform initial content and content model audit
@@ -88,10 +94,6 @@
 ### Theming
 * [ ] Convert Style Guide style code into Theme
 
-### Set up development environment
-* [ ] Install CSS Source Maps tech so sources of SASS code can be read in Chrome
-* [ ] Document development environment
-
 ## 04 Content development & Search engine optimisation
 ### SEO
 * [ ] Brainstorm Keyword Research
@@ -124,6 +126,20 @@
 ### Flags
 ### Admin dashboard views
 ### Contexts
+
+## Site launch
+* [ ] Set all completed content to Published
+* [ ] Draft and publish a Press release and site page about new site launch
+* [ ] Draft then queue-up Facebook and Twitter posts promoting the new launch
+
+## Dev-Ops
+* [ ] Switch domain across
+
+## Documentation
+
+## Support
+
+***
 
 ## GITHUB LABELS
 
