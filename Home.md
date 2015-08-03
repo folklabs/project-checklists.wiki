@@ -1,8 +1,8 @@
 # ABOUT THIS WIKI
-* [ ] This wiki is for adding guides and notes on how we run projects and how to use this repo.
-* [ ] It is divide into sections which roughly map to the various phases of a project. Since we aim to work in an agile way, it cannot detail each sprint but, instead, aims to be a flight-check style list which can be used to ensure that all tasks which need to be done on a typical website project build have been addressed.
+This wiki is for adding guides and notes on how we run projects and how to use this repo.
+It is divided into sections which roughly map to the various phases of a project. Since we aim to work in an agile way, it cannot detail each sprint but, instead, aims to be a flight-check style list which can be used to ensure that all tasks which need to be done on a typical website project build have been addressed.
 
-## 00 Project setup
+## 00 Project admin & setup
 
 ### Configure project management systems
 * [ ] Set up project on GDrive
@@ -138,9 +138,24 @@
 
 
 ## Dev-Ops
+
+### Domain
 * [ ] Switch domain across
 * [ ] Set URL redirections in .htaccess
+
+### Server
 * [ ] Mothball old site
+
+### Email
+* [ ] Check correct recipient email is set in admin/structure/contact
+* [ ] Enable social sharing widgets
+* [ ] Integrate Twitter account into site
+
+### After going live
+* [ ] On Pantheon, check dev and test sites are password protected
+* [ ] Check no live cached content refers back to dev/test
+
+### Security
 * [ ] Update Mollom keys
 
 ## Ongoing monitoring
