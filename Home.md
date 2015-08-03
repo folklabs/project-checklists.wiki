@@ -2,7 +2,7 @@
 * [ ] This wiki is for adding guides and notes on how we run projects and how to use this repo.
 * [ ] It is divide into sections which roughly map to the various phases of a project. Since we aim to work in an agile way, it cannot detail each sprint but, instead, aims to be a flight-check style list which can be used to ensure that all tasks which need to be done on a typical website project build have been addressed.
 
-## 00 PROJECT SETUP
+## 00 Project setup
 * [ ] Set up project on GDrive
 * [ ] Set up project on Dropbox
 * [ ] Set up project on Trello
@@ -16,7 +16,7 @@
 * [ ] Create / review client's business analysis & SWOT
 * [ ] Create / review organisational strategy for end product
 
-## 01 RESEARCH
+## 01 Research phase
 * [ ] Perform initial content and content model audit
 * [ ] Define user roles
 * [ ] Define maximum of 3 personas which typify top priority user roles
@@ -46,7 +46,7 @@
 * [ ] Use User Stories to define User Journeys
 * [ ] Use
 
-## 02 ANALYSE
+## 02 Analysis phase
 * [ ] UX: Generate minimum number of User Personae based on new or existing customers
 * [ ] UX: Assign User Scenarios or Key User Goals & Tasks to relevant Personae
 * [ ] UX: Flowchart User Journeys to achieve User Goals for each Personae
@@ -59,7 +59,7 @@
 * [ ] Hold Folk Labs meeting to agree on what can actually be built
 * [ ] Define content & functionality & final Project Scope 1 comment
 
-## 03 DESIGN
+## 03 Design phase
 
 ### Users
 * [ ] Define set of personae
@@ -92,15 +92,7 @@
 * [ ] Install CSS Source Maps tech so sources of SASS code can be read in Chrome
 * [ ] Document development environment
 
-## 04 CONTENT & SEO
-Site map
-* Authenticate with Google
-* Submit XML sitemap to Google
-* Authenticate with Bing
-* Submit XML sitemap to Bing
-* Check for broken links. [W3C Link Checker](validator.w3.org—checklink) <http://validator.w3.org/checklink)>
-* Track the site with Google Analytics
-
+## 04 Content development & Search engine optimisation
 ### SEO
 * [ ] Brainstorm Keyword Research
 * [ ] Categorise each specific Keyword Phrase into groups
@@ -112,16 +104,26 @@ Site map
 * [ ] Compare number of searches each keyword phrase gets compared with its relevance and its competitiveness level to determine which phrases should be promoted
 * [ ] Install modules: google_analytics, search404, metatag, global_redirect, redirect, xmlsitemap, site_map.
 * [ ] seositecheckup.com <http://seositecheckup.com/>
-
-### Reference
-
+* [ ] Configure Site map
+* [ ] Authenticate with Google
+* [ ] Submit XML sitemap to Google
+* [ ] Authenticate with Bing
+* [ ] Submit XML sitemap to Bing
+* [ ] Check for broken links. [W3C Link Checker](validator.w3.org—checklink) <http://validator.w3.org/checklink)>
+* [ ] Track the site with Google Analytics
 ### Tools
 * www.amazeelabs.com—drupal-seo-checklist-2013 <http://www.amazeelabs.com/en/blog/drupal-seo-checklist-2013>
 
 ### USER INTERFACE
 
-### ADMIN CONFIGURATION
-Rewrite all admin site notification emails to be clear and usable
+## ADMIN CONFIGURATION
+
+### Site notifications and mails
+* [ ] Rewrite all admin site notification emails to be clear and usable
+### Rules
+### Flags
+### Admin dashboard views
+### Contexts
 
 ## GITHUB LABELS
 
@@ -133,16 +135,17 @@ Rewrite all admin site notification emails to be clear and usable
 * task
 * question
 * feature-request
-* help-request
+* help-needed
+* etc...
 
 ### Phase
-* drupal
-* content / seo
 * interface / ux
+* content / seo
+* site-build
 * testing
-* documentation
 * migration
 * launch / dev-ops
+* documentation
 
 ### Components/Features (epics)
 * f-admin
@@ -151,6 +154,7 @@ Rewrite all admin site notification emails to be clear and usable
 * f-notifications
 * f-user profiles
 * f-documentation
+* etc...
 
 ### As... user role (permissions not personae)
 * as-unauthenticated
