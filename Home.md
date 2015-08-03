@@ -144,7 +144,7 @@
 ## GITHUB LABELS
 
 ### Category
-* ???spike / research needed
+* spike / research-needed
 * epic
 * story
 * theme
@@ -152,7 +152,6 @@
 * question
 * feature-request
 * help-needed
-* etc...
 
 ### Phase
 * interface / ux
@@ -170,14 +169,12 @@
 * f-notifications
 * f-user profiles
 * f-documentation
-* etc...
 
 ### As... user role (permissions not personae)
 * as-unauthenticated
 * as-authenticated
 * as-editor
 * as-admin
-* etc...
 
 ### Priority
 * p1-bug
