@@ -6,8 +6,9 @@
 * [ ] Set up project on GDrive
 * [ ] Set up project on Dropbox
 * [ ] Set up project on Trello
-* [ ] Set up project on Harvest
+* [ ] Set up client and project budget on Harvest
 * [ ] Set up project on GitHub
+* [ ] Set up client and project on Crunch
 * [ ] Set up project on Pantheon / alternate dev platform
 * [ ] Duplicate & populate Work Estimate Template
 * [ ] Duplicate & populate Client Proposal Template
