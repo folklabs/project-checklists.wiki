@@ -131,13 +131,15 @@ It is divided into sections which roughly map to the various phases of a project
 ### Tools
 * www.amazeelabs.com—drupal-seo-checklist-2013 <http://www.amazeelabs.com/en/blog/drupal-seo-checklist-2013>
 
-## Site launch
-* [ ] Set all completed content to Published
+## Launch-specific content
 * [ ] Draft and publish a Press release and site page about new site launch
 * [ ] Draft then queue-up Facebook and Twitter posts promoting the new launch
 
-
 ## Dev-Ops
+* [ ] Review https://docs.acquia.com/articles/pre-launch-check-list
+
+### Content
+* [ ] Set all completed content to Published
 
 ### Domain
 * [ ] Switch domain across
