@@ -94,6 +94,20 @@
 ### Theming
 * [ ] Convert Style Guide style code into Theme
 
+
+## ADMIN CONFIGURATION
+
+### Site notifications and mails
+* [ ] Rewrite all admin site notification emails to be clear and usable
+
+### Rules
+
+### Flags
+
+### Admin dashboard views
+
+### Contexts
+
 ## 04 Content development & Search engine optimisation
 ### SEO
 * [ ] Brainstorm Keyword Research
@@ -106,6 +120,7 @@
 * [ ] Compare number of searches each keyword phrase gets compared with its relevance and its competitiveness level to determine which phrases should be promoted
 * [ ] Install modules: google_analytics, search404, metatag, global_redirect, redirect, xmlsitemap, site_map.
 * [ ] seositecheckup.com <http://seositecheckup.com/>
+* [ ] Check Google Analytics is connected and tracking new code
 * [ ] Configure Site map
 * [ ] Authenticate with Google
 * [ ] Submit XML sitemap to Google
@@ -116,24 +131,20 @@
 ### Tools
 * www.amazeelabs.com—drupal-seo-checklist-2013 <http://www.amazeelabs.com/en/blog/drupal-seo-checklist-2013>
 
-### USER INTERFACE
-
-## ADMIN CONFIGURATION
-
-### Site notifications and mails
-* [ ] Rewrite all admin site notification emails to be clear and usable
-### Rules
-### Flags
-### Admin dashboard views
-### Contexts
-
 ## Site launch
 * [ ] Set all completed content to Published
 * [ ] Draft and publish a Press release and site page about new site launch
 * [ ] Draft then queue-up Facebook and Twitter posts promoting the new launch
 
+
 ## Dev-Ops
 * [ ] Switch domain across
+* [ ] Set URL redirections in .htaccess
+* [ ] Mothball old site
+* [ ] Update Mollom keys
+
+## Ongoing monitoring
+Monitor site for first few days to ensure it isn't overwhelmed with returning users
 
 ## Documentation
 
