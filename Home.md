@@ -2,7 +2,10 @@
 
 ***
 
-## 00 Project admin & setup
+
+
+
+## 01 Project admin & setup
 
 ### Configure project management systems
 * [ ] Set up project on GDrive
@@ -33,7 +36,9 @@
 * [ ] Document development environment
 
 
-## 01 Research phase
+
+
+## 02 Research
 
 ### Examine existing site(s)
 * [ ] Perform initial content and content model audit
@@ -62,29 +67,23 @@
 * [ ] Gather visual design inspiration
 
 
-## 02 Analysis phase
+
+
+## 03 Analysis
 * [ ] Get requirements document approved signed by client
 
 ### Requirements
 * [ ] Create Priority Features Matrix based on Competitor Analysis
 * [ ] Prioritise stories on axes (x= ease of development and y = "value to users")
 
-### Define User Journeys
+### Define User Journey flows
 * [ ] Combine User Stories to define all User Journeys
-
 
 * [ ] Develop Content Requirements with examples
 * [ ] Define Technical Requirements & Minimum System Requirements for your users
 * [ ] Create content migration instructions
 * [ ] Hold Folk Labs meeting to agree on what can actually be built
 * [ ] Define content & functionality & final Project Scope
-
-### User experience
-* [ ] Generate minimum number of User Personae based on new or existing customers
-* [ ] Assign User Scenarios or Key User Goals & Tasks to relevant Personae
-* [ ] Flowchart User Journeys to achieve User Goals for each Personae
-
-## 03 Design phase
 
 ### Users
 * [ ] Define set of personae
@@ -113,7 +112,29 @@
 * [ ] Use Style Tiles to create Visual Comps for key responsive screen sizes
 * [ ] Generate and document HTML Styleguide
 
-### Site icons
+### User experience
+* [ ] Generate minimum number of User Personae based on new or existing customers
+* [ ] Assign User Scenarios or Key User Goals & Tasks to relevant Personae
+* [ ] Flowchart User Journeys to achieve User Goals for each Personae
+
+
+
+
+## 04 Visual design
+
+### Visual comps
+* [ ] Grids, sizes, spacing, gutters
+* [ ] Key Objects: images, panels, lists,
+* [ ] Colour palette: primary, secondary, alert, info, warning and success
+* [ ] Typography: heading and body font families, weights and variants
+* [ ] Font sizes for headings, body text and controls plus variants
+* [ ] Lines
+* [ ] Identify Atomic Design modules
+* [ ] Symbols to identify icons for controls and other content
+* [ ] Image and object sizes
+* [ ]
+
+### Site favicons
 * [ ] Design site icon(s)
 * [ ] Generate all required site favicons and icons using realfavicongenerator.net <http://realfavicongenerator.net/>
 
@@ -121,7 +142,26 @@
 * [ ] Convert Style Guide style code into Theme
 
 
-## ADMIN CONFIGURATION
+
+
+## 05 Functional implementation
+
+### Basic site configuration
+
+### Install theme
+
+### Build out all content types
+* [ ] Use content type analysis to create content types
+* [ ] Identify key shared fields
+
+### Build all basic Views pages, blocks and other View types
+
+### Set up all taxonomies
+* [ ] Decide whether to use multiple vocabularies or one hierarchical vocabulary
+
+### Save content types into Features
+
+### Admin configuration
 
 ### Site notifications and mails
 * [ ] Rewrite all admin site notification emails to be clear and usable
@@ -134,7 +174,11 @@
 
 ### Contexts
 
-## 04 Content development & Search engine optimisation
+
+
+
+## 06 Content development & SEO
+
 ### SEO
 * [ ] Brainstorm Keyword Research
 * [ ] Categorise each specific Keyword Phrase into groups
@@ -193,44 +237,11 @@ Monitor site for first few days to ensure it isn't overwhelmed with returning us
 
 ## Support
 
-***
 
-## GITHUB LABELS
 
-### Category
-* spike / research-needed
-* epic
-* story
-* theme
-* task
-* question
-* feature-request
-* help-needed
 
-### Phase
-* interface / ux
-* content / seo
-* site-build
-* testing
-* migration
-* launch / dev-ops
-* documentation
 
-### Components/Features (epics)
-* f-admin
-* f-events
-* f-forums
-* f-notifications
-* f-user profiles
-* f-documentation
 
-### As... user role (permissions not personae)
-* as-unauthenticated
-* as-authenticated
-* as-editor
-* as-admin
 
-### Priority
-* p1-bug
-* p2-high
-* p3-low
+
+
