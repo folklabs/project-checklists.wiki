@@ -1,6 +1,4 @@
-INTRO
-# ABOUT THIS WIKI
-This wiki is for adding guides and notes on how Folk Labs runs web development projects. We've divided it into sections which roughly map to the various phases of a project. Since we aim to work in an agile way, it cannot detail each sprint but, instead, aims to be a flight-check style list which can be used to ensure that all tasks which need to be done on a typical website project build have been addressed.
+**ABOUT THIS WIKI: This wiki is for adding guides and notes on how Folk Labs runs web development projects. We've divided it into sections which roughly map to the various phases of a project. Since we aim to work in an agile way, it cannot detail each sprint but, instead, aims to be a flight-check style list which can be used to ensure that all tasks which need to be done on a typical website project build have been addressed.**
 
 ***
 
@@ -9,7 +7,7 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 
 # Project admin & setup
 
-## Configure project management systems
+### Configure project management systems
 * [ ] Set up project on GDrive
 * [ ] Set up project on Dropbox
 * [ ] Set up project on Trello
@@ -22,7 +20,7 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 * [ ] Create / review organisational strategy for end product
 * [ ] Identify stakeholders and project liaison at client organisation
 
-## General project management
+### General project management
 * [ ] Record project objectives to support strategic goals
 * [ ] Determine approximate project budget and timeline
 * [ ] Commit to deliver V1.0 Backlog and as many Stretch Goals as possible
@@ -31,7 +29,7 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 * [ ] Duplicate & populate Monitoring & Evaluation plan template
 * [ ] Define a Theory of Change & Test as many project Assumptions as possible
 
-## Set up development environment
+### Set up development environment
 * [ ] Set up project on Pantheon / alternate dev platform
 * [ ] Set up project on GitHub
 * [ ] Install CSS Source Maps tech so sources of SASS code can be read in Chrome
@@ -44,19 +42,19 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 
 # Research
 
-## Examine existing site(s)
+### Examine existing site(s)
 * [ ] Perform initial content and content model audit
 * [ ] Survey existing web assets and content, email alerts and transactional emails
 * [ ] Inventory and audit existing content (see external resources) into Content Audit template
 * [ ] Research competitors in the same field & organisations providing similar service in other markets
 * [ ] Gather example competitor sites
 
-## Define typical users
+### Define typical users
 * [ ] Duplicate and populate Audience research template
 * [ ] Define user roles (don't neglect admin and editor roles!)
 * [ ] Define maximum of 3 personas typical of priority user roles
 
-## Develop Epics and User Stories
+### Develop Epics and User Stories
 * [ ] Duplicate & rename User Stories template
 * [ ] List out Epics (high level functions)
 * [ ] Break up Epics into User Stories
@@ -66,7 +64,7 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 * [ ] Capture user stories into Github
 * [ ] Define GitHub feature labels according to Epics
 
-## Visual research
+### Visual research
 * [ ] Survey existing brand guides, digital branding and identity
 * [ ] Gather visual design inspiration
 
@@ -78,11 +76,11 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 # Analysis
 * [ ] Get requirements document approved signed by client
 
-## Requirements
+### Requirements
 * [ ] Create Priority Features Matrix based on Competitor Analysis
 * [ ] Prioritise stories on axes (x= ease of development and y = "value to users")
 
-## Define User Journey flows
+### Define User Journey flows
 * [ ] Combine User Stories to define all User Journeys
 
 * [ ] Develop Content Requirements with examples
@@ -91,11 +89,11 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 * [ ] Hold Folk Labs meeting to agree on what can actually be built
 * [ ] Define content & functionality & final Project Scope
 
-## Users
+### Users
 * [ ] Define set of personae
 * [ ] Create matrix of user roles and permissions
 
-## Information Architecture
+### Information Architecture
 * [ ] Define Site sections
 * [ ] Define Content Type and View requirements
 * [ ] Define Organisation Scheme (Taxonomy Vocabularies)
@@ -109,7 +107,7 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 * [ ] Define Menu (and sub-menu item) structure
 * [ ] Define URL path structures, menus, vocabularies, views, node reference
 
-## Interface and User Experience
+### Interface and User Experience
 * [ ] Duplicate & populate Wireframe Layout List Template 1
 * [ ] Wireframe mobile layouts first then expand to tablet, then finally desktop
 * [ ] User test paper prototypes on 1–3 subjects
@@ -118,7 +116,7 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 * [ ] Use Style Tiles to create Visual Comps for key responsive screen sizes
 * [ ] Generate and document HTML Styleguide
 
-## User experience
+### User experience
 * [ ] Generate minimum number of User Personae based on new or existing customers
 * [ ] Assign User Scenarios or Key User Goals & Tasks to relevant Personae
 * [ ] Flowchart User Journeys to achieve User Goals for each Personae
@@ -130,7 +128,7 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 
 # Visual design
 
-## Visual comps
+### Visual comps
 * [ ] Grids, sizes, spacing, gutters
 * [ ] Key Objects: images, panels, lists,
 * [ ] Colour palette: primary, secondary, alert, info, warning and success
@@ -142,11 +140,11 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 * [ ] Image and object sizes
 * [ ] Test colour palette with Sim Daltonism app
 
-## Site favicons
+### Site favicons
 * [ ] Design site icon(s)
 * [ ] Generate all required site favicons and icons using realfavicongenerator.net <http://realfavicongenerator.net/>
 
-## Theming
+### Theming
 * [ ] Convert Style Guide style code into Theme
 
 ***
@@ -156,33 +154,33 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 
 # Functional implementation
 
-## Basic site configuration
+### Basic site configuration
 
-## Install theme
+### Install theme
 
-## Build out all content types
+### Build out all content types
 * [ ] Use content type analysis to create content types
 * [ ] Identify key shared fields
 
-## Build all basic Views pages, blocks and other View types
+### Build all basic Views pages, blocks and other View types
 
-## Set up all taxonomies
+### Set up all taxonomies
 * [ ] Decide whether to use multiple vocabularies or one hierarchical vocabulary
 
-## Save content types into Features
+### Save content types into Features
 
-## Admin configuration
+### Admin configuration
 
-## Site notifications and mails
+### Site notifications and mails
 * [ ] Rewrite all admin site notification emails to be clear and usable
 
-## Rules
+### Rules
 
-## Flags
+### Flags
 
-## Admin dashboard views
+### Admin dashboard views
 
-## Contexts
+### Contexts
 
 ***
 
@@ -191,9 +189,9 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 
 # Content development & SEO
 
-## Content planning
+### Content planning
 
-## SEO
+### SEO
 * [ ] Brainstorm Keyword Research
 * [ ] Categorise each specific Keyword Phrase into groups
 * [ ] Use Google's keyword research tools to find related phrases
@@ -213,10 +211,10 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 * [ ] Check for broken links. [W3C Link Checker](validator.w3.org—checklink) <http://validator.w3.org/checklink)>
 * [ ] Track the site with Google Analytics
 
-## Tools
+### Tools
 * www.amazeelabs.com—drupal-seo-checklist-2013 <http://www.amazeelabs.com/en/blog/drupal-seo-checklist-2013>
 
-## Launch-specific content
+### Launch-specific content
 * [ ] Draft and publish a Press release and site page about new site launch
 * [ ] Draft then queue-up Facebook and Twitter posts promoting the new launch
 
@@ -227,7 +225,8 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 
 # Accessibility testing
 
-## ARIA Landmarks (see http://a11yproject.com/checklist.html)
+### ARIA Landmarks
+See http://a11yproject.com/checklist.html
 * [ ] ARIA Landmarks set up correctly for banner, navigation, main, article, aside ("complementary"), footer ("contentinfo"), meta info, copyright, company info, etc, form role="search", Language Attribute, etc
 * [ ] Language attribute declared on HTML element
 * [ ] Specify a language with the lang attribute on the <html> element.
@@ -265,26 +264,26 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 # Dev-Ops and Site Launch
 * [ ] Review https://docs.acquia.com/articles/pre-launch-check-list
 
-## Content
+### Content
 * [ ] Set all completed content to Published
 
-## Domain
+### Domain
 * [ ] Switch domain across
 * [ ] Set URL redirections in .htaccess
 
-## Server configuration
+### Server configuration
 * [ ] Mothball old site
 
-## Email
+### Email
 * [ ] Check correct recipient email is set in admin/structure/contact
 * [ ] Enable social sharing widgets
 * [ ] Integrate Twitter account into site
 
-## After going live
+### After going live
 * [ ] On Pantheon, check dev and test sites are password protected
 * [ ] Check no live cached content refers back to dev/test
 
-## Security
+### Security
 * [ ] Update Mollom keys
 
 ***
@@ -292,14 +291,14 @@ This wiki is for adding guides and notes on how Folk Labs runs web development p
 
 
 
-## 08 Documentation
+# Documentation
 
 ***
 
 
 
 
-## 08 Ongoing monitoring and support
+# Ongoing monitoring and support
 Monitor site for first few days to ensure it isn't overwhelmed with returning users
 
 
