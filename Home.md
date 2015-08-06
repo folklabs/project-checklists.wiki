@@ -1,6 +1,6 @@
-# ABOUT THIS WIKI
-This wiki is for adding guides and notes on how we run projects and how to use this repo.
-It is divided into sections which roughly map to the various phases of a project. Since we aim to work in an agile way, it cannot detail each sprint but, instead, aims to be a flight-check style list which can be used to ensure that all tasks which need to be done on a typical website project build have been addressed.
+**ABOUT THIS WIKI:** This wiki is for adding guides and notes on how we run projects and how to use this repo. It is divided into sections which roughly map to the various phases of a project. Since we aim to work in an agile way, it cannot detail each sprint but, instead, aims to be a flight-check style list which can be used to ensure that all tasks which need to be done on a typical website project build have been addressed.
+
+***
 
 ## 00 Project admin & setup
 
