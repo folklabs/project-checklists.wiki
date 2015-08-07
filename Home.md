@@ -54,6 +54,10 @@
 * [ ] Define user roles (don't neglect admin and editor roles!)
 * [ ] Define maximum of 3 personas typical of priority user roles
 
+### Recruit user research subjects
+* [ ] Create list from CRM, Users engaged on blogs / forums, eNews or marketing lists
+* [ ] Form a User Group panel
+
 ### Develop Epics and User Stories
 * [ ] Duplicate & rename User Stories template
 * [ ] List out Epics (high level functions)
@@ -262,7 +266,19 @@ See http://a11yproject.com/checklist.html
 
 
 # Dev-Ops and Site Launch
+
+### Project management
+* [ ] Get client approval sign-off for final specifications
+* [ ] Client approval sign-off for project completion
+* [ ] Duplicate Folk Labs After-care survey template & submit to client
+* [ ] Agree maintenance contract and terms, payments etc
+
+### Training
+* [ ] Provide site management and admin training to admin team
+* [ ] Create tutorial videos
+
 * [ ] Review https://docs.acquia.com/articles/pre-launch-check-list
+* [ ] Subscribe to Pantheon
 
 ### Content
 * [ ] Set all completed content to Published
@@ -285,6 +301,8 @@ See http://a11yproject.com/checklist.html
 
 ### Security
 * [ ] Update Mollom keys
+
+
 
 ***
 
