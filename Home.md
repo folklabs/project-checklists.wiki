@@ -1,4 +1,15 @@
-**ABOUT THIS WIKI: This wiki is for adding guides and notes on how Folk Labs runs web development projects. We've divided it into sections which roughly map to the various phases of a project. Since we aim to work in an agile way, it cannot detail each sprint but, instead, aims to be a flight-check style list which can be used to ensure that all tasks which need to be done on a typical website project build have been addressed.**
+# ABOUT THIS WIKI
+We've divided this flightcheck list into sections which roughly map to typical project phases. Since we aim to work in an agile way, it cannot detail each sprint. Instead, we aim to ensure that all tasks which must be completed on web builds build have been addressed before launch.**
+
+# About our methodology
+This wiki breaks down our methodology into phases.
+
+We use four types of design activity to complete a project:
+
+* **Research:** Gather information as a raw material to use in analysis
+* **Analyse:** Examine findings to uncover information on the context for the artifact and identify opportunities for innovation and improvement
+* **Design:** Develop ideas and prototypes approximating to the final artifact
+* **Validate:** Test to check whether our artefact will successfully meet its objectives
 
 ***
 
@@ -34,6 +45,9 @@
 * [ ] Set up project on GitHub
 * [ ] Install CSS Source Maps tech so sources of SASS code can be read in Chrome
 * [ ] Document development environment
+* [ ] Set up Drupal working site
+* [ ] Check public images folder is set up to allow User image default picture files (https://www.drupal.org/node/1090770)
+
 
 ***
 
@@ -43,20 +57,24 @@
 # Research
 
 ### Examine existing site(s)
-* [ ] Perform initial content and content model audit
-* [ ] Survey existing web assets and content, email alerts and transactional emails
-* [ ] Inventory and audit existing content (see external resources) into Content Audit template
-* [ ] Research competitors in the same field & organisations providing similar service in other markets
-* [ ] Gather example competitor sites
+  * [ ] Perform initial content and content model audit
+  * [ ] Survey existing web assets and content, email alerts and transactional emails
+  * [ ] Inventory and audit existing content (see external resources) into Content Audit template
+  * [ ] Research competitors in the same field & organisations providing similar service in other markets
+  * [ ] Gather example competitor sites
 
 ### Define typical users
-* [ ] Duplicate and populate Audience research template
-* [ ] Define user roles (don't neglect admin and editor roles!)
-* [ ] Define maximum of 3 personas typical of priority user roles
+  * [ ] Duplicate and populate Audience research template
+  * [ ] Define user roles (don't neglect admin and editor roles!)
+  * [ ] Define maximum of 3 personas typical of priority user roles
 
 ### Recruit user research subjects
-* [ ] Create list from CRM, Users engaged on blogs / forums, eNews or marketing lists
-* [ ] Form a User Group panel
+* [ ] Build test subjects address book from:
+  * existing client CRM
+  * Users engaged on blogs, social media platforms and forums
+  * eNews or marketing lists
+  * Other lists
+* [ ] Contact test subjects to ask them to join a User Group mailing list
 
 ### Develop Epics and User Stories
 * [ ] Duplicate & rename User Stories template
@@ -148,9 +166,6 @@
 * [ ] Design site icon(s)
 * [ ] Generate all required site favicons and icons using realfavicongenerator.net <http://realfavicongenerator.net/>
 
-### Theming
-* [ ] Convert Style Guide style code into Theme
-
 ***
 
 
@@ -184,7 +199,27 @@
 
 ### Admin dashboard views
 
-### Contexts
+### Contexts and Spaces
+
+***
+
+
+
+
+# Theming
+
+### Templates
+* [ ] Use wireframes to create template listing
+
+### Display Suite (or Panels)
+* [ ] Convert Style Guide style code into Theme
+
+### Admin Form usability
+* [ ] Edit all node creation forms so all fields are in vertical tabs
+* [ ] Use Rules Forms support to disable unnecessary UI elements
+* [ ] Install proper Preview module
+* [ ] Use Contextual Admin to create custom Admin screens
+* [ ]
 
 ***
 
