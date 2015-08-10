@@ -76,6 +76,10 @@ We use four types of design activity to complete a project:
   * Other lists
 * [ ] Contact test subjects to ask them to join a User Group mailing list
 
+### Existing user survey
+* [ ] Draft a simple survey on Survey Monkey or similar to ask key questions from as wide a group of users as possible
+* [ ] Publish and promote survey to all users
+
 ### Develop Epics and User Stories
 * [ ] Duplicate & rename User Stories template
 * [ ] List out Epics (high level functions)
@@ -112,36 +116,38 @@ We use four types of design activity to complete a project:
 * [ ] Define content & functionality & final Project Scope
 
 ### Users
-* [ ] Define set of personae
+* [ ] Define the minimum number of User Personae based on new or existing customers
 * [ ] Create matrix of user roles and permissions
+* [ ] Assign User Scenarios or Key User Goals & Tasks to relevant Personae
+
 
 ### Information Architecture
-* [ ] Define Site sections
+* [ ] Define Site sections as Contexts and Spaces
 * [ ] Define Content Type and View requirements
-* [ ] Define Organisation Scheme (Taxonomy Vocabularies)
-* [ ] Define Content Categories (Taxonomies)
-* [ ] Define Category Labels (Taxonomy Terms)
+* [ ] Define Organisation Scheme (requirements for Taxonomy Vocabularies)
+* [ ] Define Content Categories (which terms to add to each Vocabulary)
+* [ ] Define Category Labels (write actual Taxonomy Terms)
 * [ ] Define Book outlines
-* [ ] Mockup site navigation with sitemap
+* [ ] User test site sections to ensure all sections have been captured
 * [ ] Define URL path structure
 * [ ] Define Breadcrumbs structure
 * [ ] Define Page title structure
 * [ ] Define Menu (and sub-menu item) structure
-* [ ] Define URL path structures, menus, vocabularies, views, node reference
+* [ ] Define URL path structures, menus, vocabularies, views, node references
+* [ ] Run a Card Sort with Users to test assumptions on Organisation Schemes
+* [ ] Mockup site navigation with sitemap
+* [ ] Test site navigation menu with Users
 
-### Interface and User Experience
-* [ ] Duplicate & populate Wireframe Layout List Template 1
-* [ ] Wireframe mobile layouts first then expand to tablet, then finally desktop
-* [ ] User test paper prototypes on 1–3 subjects
-* [ ] Develop Style Tiles
-* [ ] Decide on media query widths
-* [ ] Use Style Tiles to create Visual Comps for key responsive screen sizes
-* [ ] Generate and document HTML Styleguide
-
-### User experience
-* [ ] Generate minimum number of User Personae based on new or existing customers
-* [ ] Assign User Scenarios or Key User Goals & Tasks to relevant Personae
+### User and site journeys and flows
 * [ ] Flowchart User Journeys to achieve User Goals for each Personae
+* [ ] Test User Journey map with
+
+### Interface and layout
+* [ ] Duplicate & populate Wireframe Layout List Template 1
+* [ ] Wireframe mobile layouts first then expand to tablet, then finally desktop layouts
+
+### Design testing
+* [ ] Test paper or digital prototypes with focus group(s) of 1–3 subjects
 
 ***
 
@@ -151,6 +157,9 @@ We use four types of design activity to complete a project:
 # Visual design
 
 ### Visual comps
+* [ ] Develop Style Tiles
+* [ ] Use Style Tiles to create Visual Comps for key responsive screen sizes
+* [ ] Decide on media query widths
 * [ ] Grids, sizes, spacing, gutters
 * [ ] Key Objects: images, panels, lists,
 * [ ] Colour palette: primary, secondary, alert, info, warning and success
@@ -165,6 +174,7 @@ We use four types of design activity to complete a project:
 ### Site favicons
 * [ ] Design site icon(s)
 * [ ] Generate all required site favicons and icons using realfavicongenerator.net <http://realfavicongenerator.net/>
+
 
 ***
 
