@@ -57,16 +57,16 @@ We use four types of design activity to complete a project:
 # Research
 
 ### Examine existing site(s)
-  * [ ] Perform initial content and content model audit
-  * [ ] Survey existing web assets and content, email alerts and transactional emails
-  * [ ] Inventory and audit existing content (see external resources) into Content Audit template
-  * [ ] Research competitors in the same field & organisations providing similar service in other markets
-  * [ ] Gather example competitor sites
+* [ ] Perform initial content and content model audit
+* [ ] Survey existing web assets and content, email alerts and transactional emails
+* [ ] Inventory and audit existing content (see external resources) into Content Audit template
+* [ ] Research competitors in the same field & organisations providing similar service in other markets
+* [ ] Gather example competitor sites
 
 ### Define typical users
-  * [ ] Duplicate and populate Audience research template
-  * [ ] Define user roles (don't neglect admin and editor roles!)
-  * [ ] Define maximum of 3 personas typical of priority user roles
+* [ ] Duplicate and populate Audience research template
+* [ ] Define user roles (don't neglect admin and editor roles!)
+* [ ] Define maximum of 3 personas typical of priority user roles
 
 ### Recruit user research subjects
 * [ ] Build test subjects address book from:
