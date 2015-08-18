@@ -1,1 +1,0 @@
-* Set module update settings to weekly and for security updates only.

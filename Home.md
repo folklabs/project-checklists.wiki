@@ -6,10 +6,38 @@ This wiki breaks down our methodology into phases.
 
 We use four types of design activity to complete a project:
 
-* **Research:** Gather information as a raw material to use in analysis
-* **Analyse:** Examine findings to uncover information on the context for the artifact and identify opportunities for innovation and improvement
+* **Explore:** Gather and analyse research as a raw material to drive design
 * **Design:** Develop ideas and prototypes approximating to the final artifact
-* **Validate:** Test to check whether our artefact will successfully meet its objectives
+* **Build:** Build the final artifact
+* **Validate:** Test to check whether our artefact successfully meets its objectives
+
+Our overall project methodology is fairly classic and is derived from a synthesis of the Permaculture SADIM model.
+
+We record tasks in Harvest under the following categories. Where possible, these labels are mapped to our design framework:
+
+## Explore
+* Research
+* Project management
+* Meetings & workshops
+
+## Design
+* Scoping, prototyping & wireframing
+* Site architecting, data modelling & auditing
+* Design & branding
+
+## Build
+* Development & site building
+* Data migration
+* Theming & front-end development
+* Content development & optimisation
+* Dev-ops & system admin
+
+## Validate
+* Quality assurance & testing
+* Communications & client relations
+* Technical support
+* Client amendments
+
 
 ***
 
@@ -33,21 +61,26 @@ We use four types of design activity to complete a project:
 
 ### General project management
 * [ ] Record project objectives to support strategic goals
-* [ ] Determine approximate project budget and timeline
-* [ ] Commit to deliver V1.0 Backlog and as many Stretch Goals as possible
+* [ ] Back-cast from objectives to a Theory of Change
+* [ ] Use ToC to test as many project Assumptions as possible
 * [ ] Prepare project charter to scope project and get authorisation to proceed
 * [ ] Duplicate & Populate Compliance Template
 * [ ] Duplicate & populate Monitoring & Evaluation plan template
-* [ ] Define a Theory of Change & Test as many project Assumptions as possible
+* [ ] Commit to deliver V1.0 Backlog and as many Stretch Goals as possible
+
+### Budget details
+* [ ] Determine approximate project budget and timeline
+* [ ] Determine approximate ongoing hosting budget and requirements
 
 ### Set up development environment
+* [ ] Verify client domain name(s) are registered and working
 * [ ] Set up project on Pantheon / alternate dev platform
 * [ ] Set up project on GitHub
 * [ ] Install CSS Source Maps tech so sources of SASS code can be read in Chrome
 * [ ] Document development environment
 * [ ] Set up Drupal working site
 * [ ] Check public images folder is set up to allow User image default picture files (https://www.drupal.org/node/1090770)
-
+* [ ] Set module update settings to weekly and for security updates only.
 
 ***
 
@@ -60,13 +93,17 @@ We use four types of design activity to complete a project:
 * [ ] Perform initial content and content model audit
 * [ ] Survey existing web assets and content, email alerts and transactional emails
 * [ ] Inventory and audit existing content (see external resources) into Content Audit template
+* [ ] Conduct an interface audit
+  * Screenshot each interface element across entire site
+  * Gather common elements together into page
+  * Name each element and identify points of difference between them
 * [ ] Research competitors in the same field & organisations providing similar service in other markets
 * [ ] Gather example competitor sites
 
-### Define typical users
+### Define user types
 * [ ] Duplicate and populate Audience research template
-* [ ] Define user roles (don't neglect admin and editor roles!)
 * [ ] Define maximum of 3 personas typical of priority user roles
+* [ ] Align personas with Drupal user roles (including admin and editor roles!)
 
 ### Recruit user research subjects
 * [ ] Build test subjects address book from:
@@ -183,9 +220,17 @@ We use four types of design activity to complete a project:
 
 # Functional implementation
 
-### Basic site configuration
+### Development
 
-### Install theme
+### Basic site configuration
+* [ ] Set up shared Dev- instance on Pantheon
+* [ ] Set up Version Control System
+* [ ] Set up local copies
+* [ ] Store backup in case of emergecy need to fallback to older site
+* [ ] Identify modules or plugins required [ADD Google Sheet URL here]
+* [ ] Check time zone configuration on server and in Drupal
+* [ ] Install and configure theme
+* [ ] Configure .info file
 
 ### Build out all content types
 * [ ] Use content type analysis to create content types
@@ -202,6 +247,9 @@ We use four types of design activity to complete a project:
 
 ### Site notifications and mails
 * [ ] Rewrite all admin site notification emails to be clear and usable
+* [ ] Register and configure all site emails (info@example.com, press@example.com etc)
+* [ ] Configure Mandrill or MailChimp to run batch email sending or other mail server
+* [ ] Draft text for all site emails and notifications
 
 ### Rules
 
@@ -211,12 +259,26 @@ We use four types of design activity to complete a project:
 
 ### Contexts and Spaces
 
+* [ ] Install release candidate for capacity testing, performance tuning and to solicit user feedback
+* [ ] Transfer code, files and database to web host
+* [ ] Deploy new site to live
+* [ ] Send log in codes to client
+
+### Roles and permissions
+* [ ] Review all roles and permissions to ensure all users have correct permissions and permission to grant other users correct permissions.
+
 ***
 
 
 
 
 # Theming
+
+
+### Configure file structure
+* [ ] Sketch out component classes in SASS files
+* [ ] Define components then generate draft CSS classes
+* [ ] Generate SCSS files for each component
 
 ### Templates
 * [ ] Use wireframes to create template listing
@@ -231,6 +293,8 @@ We use four types of design activity to complete a project:
 * [ ] Use Contextual Admin to create custom Admin screens
 * [ ]
 
+### Provision placeholder content
+* [ ] Generate fake content to enable previewing of live site content
 ***
 
 
@@ -306,7 +370,13 @@ See http://a11yproject.com/checklist.html
 * [ ] Site tested extensively on iOS iPad (Chrome, Safari)
 * [ ] Site tested extensively on iOS iPhone (Chrome, Safari)
 
-
+### Remote testing
+* [ ] Prepare Live- site before inviting user testing group into test site:
+* [ ] Check is site name and email correct?
+* [ ] Is email configuration setup?
+* [ ] Are typical performance and caching options enabled?
+* [ ] Draft then send test email out to user group
+* [ ]
 
 
 
@@ -334,9 +404,10 @@ See http://a11yproject.com/checklist.html
 
 ### Server configuration
 * [ ] Mothball old site
+* [ ] Check cron runs are configured to occur at correct frequency
 
 ### Email
-* [ ] Check correct recipient email is set in admin/structure/contact
+* [ ] Check correct email addresses are set in `admin/structure/contact` for site emails
 * [ ] Enable social sharing widgets
 * [ ] Integrate Twitter account into site
 
@@ -346,7 +417,9 @@ See http://a11yproject.com/checklist.html
 
 ### Security
 * [ ] Update Mollom keys
-
+* [ ] Delete all data from previous hosting company servers
+* [ ] Shut down previous hosting company accounts
+* [ ] Arrange for refund of any pre-paid hosting services with old hosting company
 
 
 ***
