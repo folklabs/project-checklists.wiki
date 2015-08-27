@@ -295,6 +295,10 @@ We record tasks in Harvest under the following categories. Where possible, these
 
 ### Provision placeholder content
 * [ ] Generate fake content to enable previewing of live site content
+
+### Validate style code
+* [ ] Test site with http://cssstats.com and W3C Validators
+
 ***
 
 
