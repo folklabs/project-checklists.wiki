@@ -172,7 +172,7 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Define Menu (and sub-menu item) structure
 * [ ] Define URL path structures, menus, vocabularies, views, node references
 * [ ] Run a Card Sort with Users to test assumptions on Organisation Schemes
-* [ ] Mockup site navigation with sitemap
+* [ ] Mockup site navigation in a sitemap
 * [ ] Test site navigation menu with Users
 
 ### User and site journeys and flows
@@ -435,7 +435,7 @@ See http://a11yproject.com/checklist.html
 
 
 # Ongoing monitoring and support
-Monitor site for first few days to ensure it isn't overwhelmed with returning users
+* [ ] Monitor site for first few days to ensure it isn't overwhelmed with returning users
 
 
 
