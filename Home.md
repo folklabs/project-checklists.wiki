@@ -253,6 +253,8 @@ We record tasks in Harvest under the following categories. Where possible, these
 
 ### Rules
 
+### Feeds
+
 ### Flags
 
 ### Admin dashboard views
