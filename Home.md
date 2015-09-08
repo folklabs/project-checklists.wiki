@@ -1,4 +1,12 @@
 # ABOUT THIS WIKI
+
+From Harvest:
+- data migration
+- design and branding
+- Quality assurance and testing
+- scoping, prototyping & wireframing
+- site architecting, data modelling & auditing
+
 We've divided this flightcheck list into sections which roughly map to typical project phases. Since we aim to work in an agile way, it cannot detail each sprint. Instead, we aim to ensure that all tasks which must be completed on web builds build have been addressed before launch.**
 
 # About our methodology
