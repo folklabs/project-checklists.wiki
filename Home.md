@@ -54,6 +54,17 @@ We record tasks in Harvest under the following categories. Where possible, these
 
 # Project admin & setup
 
+### From project dashboard
+* [ ] Add project to [General Project schedule](https://docs.google.com/spreadsheet/ccc?key=0AvwNdTyma3n1dHVQVEl6YnRMRFVmV0JFWnJLNXQ4Zmc&usp=drive_web#gid=0)
+* [ ] Conduct [Web Project Discovery Questionnaire](https://docs.google.com/document/d/1pBiMy9e0koAry-c9zBMV-czQzQNuzapTFAnduDgsCfk/edit#heading=h.whz3u68ldlie)
+* [ ] Conduct [Design Discovery Questionnaire](https://docs.google.com/document/d/1YI5zQKbJs7w8cjki_yK4z_0O7WvXDA-I8GrsEsCxFrc/edit)
+* [ ] Draft: Project evaluation (10% of final project cost)
+* [ ] Document general project risks in either a Risk Register or SWOT analysis
+* [ ] Estimate hours and costs using using [Task Estimating Table Template](https://docs.google.com/spreadsheet/ccc?key=0AlOUuefVMiOIdGg1c2QwZnJZUHptNHJWT2pvYTI2SlE#gid=0)
+* [ ] Prepare quote or proposal based on the basic [Proposal Template](https://docs.google.com/document/d/1NzYzerknR4KXQFeluaUVWG4jo0DgADhNAkG3v3q0RWA/edit)
+* [ ] Send [Folk Labs Terms & Conditions](https://docs.google.com/document/d/1vG3WzvFn38-3EwYGgNcEleL90Pl00ILu2gbd1K2xQNo/edit?usp=drive_web) for client to sign and return
+
+
 ### Configure project management systems
 * [ ] Set up project on GDrive
 * [ ] Set up project on Dropbox
@@ -68,6 +79,7 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Identify stakeholders and project liaison at client organisation
 
 ### General project management
+* [ ] Collect contact details of all relevant client team members (emails, twitter, phone, mobile, etc) and enter them into Phone / Gmail contacts
 * [ ] Record project objectives to support strategic goals
 * [ ] Back-cast from objectives to a Theory of Change
 * [ ] Use ToC to test as many project Assumptions as possible
@@ -101,6 +113,7 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Perform initial content and content model audit
 * [ ] Survey existing web assets and content, email alerts and transactional emails
 * [ ] Inventory and audit existing content (see external resources) into Content Audit template
+* [ ] Set client a task to create a list of 50-100 potential blog posts
 * [ ] Conduct an interface audit
   * Screenshot each interface element across entire site
   * Gather common elements together into page
@@ -112,6 +125,7 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Duplicate and populate Audience research template
 * [ ] Define maximum of 3 personas typical of priority user roles
 * [ ] Align personas with Drupal user roles (including admin and editor roles!)
+* [ ] Audit client's team to identify roles and permissions
 
 ### Recruit user research subjects
 * [ ] Build test subjects address book from:
@@ -244,6 +258,9 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Use content type analysis to create content types
 * [ ] Identify key shared fields
 
+### Build node edit forms
+* [ ] Group related fields together into vertical tabs
+
 ### Build all basic Views pages, blocks and other View types
 
 ### Set up all taxonomies
@@ -277,6 +294,11 @@ We record tasks in Harvest under the following categories. Where possible, these
 ### Roles and permissions
 * [ ] Review all roles and permissions to ensure all users have correct permissions and permission to grant other users correct permissions.
 
+### Mail and notifications
+* [ ] Ask client for all site mail and team mail details
+* [ ] Define mail rules and flows
+* [ ]
+
 ***
 
 
@@ -308,6 +330,22 @@ We record tasks in Harvest under the following categories. Where possible, these
 
 ### Validate style code
 * [ ] Test site with http://cssstats.com and W3C Validators
+
+### Theming checklist
+Generate individual templates for every unique page.
+(DO NOT use default Display Suite page templates - they don't offer unique object classes to hang CSS selectors onto)
+* [ ] Views
+* [ ] Blocks
+* [ ] User profiles
+* [ ] Admin section
+* [ ] Node content
+* [ ] Category listings
+* [ ] Search results
+* [ ] 404 page
+* [ ] Access denied page
+* [ ] Site offline page
+* [ ]
+
 
 ***
 
@@ -396,24 +434,27 @@ See http://a11yproject.com/checklist.html
 
 # Dev-Ops and Site Launch
 
-### Project management
-* [ ] Get client approval sign-off for final specifications
-* [ ] Client approval sign-off for project completion
-* [ ] Duplicate Folk Labs After-care survey template & submit to client
-* [ ] Agree maintenance contract and terms, payments etc
-
 ### Training
 * [ ] Provide site management and admin training to admin team
 * [ ] Create tutorial videos
 
+### System management
 * [ ] Review https://docs.acquia.com/articles/pre-launch-check-list
 * [ ] Subscribe to Pantheon
+* [ ] Remove development modules
+  * Views UI module
+  * Devel modules
+  * Masquerade
+
 
 ### Content
 * [ ] Set all completed content to Published
+* [ ] Set Featured and Pinned flags on appropriate content
 
 ### Domain
-* [ ] Switch domain across
+* [ ] Allow at least 48 hours for changes to propagate across the web
+* [ ] Ensure name servers are correct for the DNS configuration
+* [ ] Update the A and CNAME records in the DNS configuration as required
 * [ ] Set URL redirections in .htaccess
 
 ### Server configuration
@@ -435,6 +476,11 @@ See http://a11yproject.com/checklist.html
 * [ ] Shut down previous hosting company accounts
 * [ ] Arrange for refund of any pre-paid hosting services with old hosting company
 
+
+### Project management
+* [ ] Duplicate Folk Labs After-care survey template & submit to client
+* [ ] Obtain client approval sign-off for final completed Dev- site
+* [ ] Agree maintenance contract and terms, payments etc
 
 ***
 
