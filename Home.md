@@ -54,16 +54,32 @@ We record tasks in Harvest under the following categories. Where possible, these
 
 # Project admin & setup
 
-### From project dashboard
+### General project documentation
 * [ ] Add project to [General Project schedule](https://docs.google.com/spreadsheet/ccc?key=0AvwNdTyma3n1dHVQVEl6YnRMRFVmV0JFWnJLNXQ4Zmc&usp=drive_web#gid=0)
-* [ ] Conduct [Web Project Discovery Questionnaire](https://docs.google.com/document/d/1pBiMy9e0koAry-c9zBMV-czQzQNuzapTFAnduDgsCfk/edit#heading=h.whz3u68ldlie)
+* [ ] Send [Folk Labs Terms & Conditions](https://docs.google.com/document/d/1vG3WzvFn38-3EwYGgNcEleL90Pl00ILu2gbd1K2xQNo/edit?usp=drive_web) for client to sign and return
+* [ ] Collect contact details of all relevant client team members (emails, twitter, phone, mobile, etc) and enter them into Phone / Gmail contacts
+
+### Gather documentation
 * [ ] Conduct [Design Discovery Questionnaire](https://docs.google.com/document/d/1YI5zQKbJs7w8cjki_yK4z_0O7WvXDA-I8GrsEsCxFrc/edit)
-* [ ] Draft: Project evaluation (10% of final project cost)
-* [ ] Document general project risks in either a Risk Register or SWOT analysis
+* [ ] Conduct [Web Project Discovery Questionnaire](https://docs.google.com/document/d/1pBiMy9e0koAry-c9zBMV-czQzQNuzapTFAnduDgsCfk/edit#heading=h.whz3u68ldlie)
+* [ ] Complete a Theory of Change to test as many project Assumptions as possible
+* [ ] Record project objectives to support strategic goals
+* [ ] Back-cast from objectives to a Theory of Change
+* [ ] Duplicate & Populate Compliance Template
+* [ ] Duplicate & populate Monitoring & Evaluation plan template
+* [ ] Determine approximate project budget and timeline
+* [ ] Determine approximate ongoing hosting budget and requirements
+* [ ] Duplicate & populate Work Estimate Template
+* [ ] Duplicate & populate Client Proposal Template
+* [ ] Create / review client's Mission Statement
+* [ ] Create / review client's business analysis & SWOT
+* [ ] Create / review organisational strategy for end product
+* [ ] Identify stakeholders and project liaison at client organisation
 * [ ] Estimate hours and costs using using [Task Estimating Table Template](https://docs.google.com/spreadsheet/ccc?key=0AlOUuefVMiOIdGg1c2QwZnJZUHptNHJWT2pvYTI2SlE#gid=0)
 * [ ] Prepare quote or proposal based on the basic [Proposal Template](https://docs.google.com/document/d/1NzYzerknR4KXQFeluaUVWG4jo0DgADhNAkG3v3q0RWA/edit)
-* [ ] Send [Folk Labs Terms & Conditions](https://docs.google.com/document/d/1vG3WzvFn38-3EwYGgNcEleL90Pl00ILu2gbd1K2xQNo/edit?usp=drive_web) for client to sign and return
-
+* [ ] Prepare project charter to scope project and get authorisation to proceed
+* [ ] Commit to deliver V1.0 Backlog and as many Stretch Goals as possible
+* [ ] Document general project risks in either a Risk Register or SWOT analysis
 
 ### Configure project management systems
 * [ ] Set up project on GDrive
@@ -71,26 +87,6 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Set up project on Trello
 * [ ] Set up client and project budget on Harvest
 * [ ] Set up client and project on Crunch
-* [ ] Duplicate & populate Work Estimate Template
-* [ ] Duplicate & populate Client Proposal Template
-* [ ] Create / review client's Mission Statement
-* [ ] Create / review client's business analysis & SWOT
-* [ ] Create / review organisational strategy for end product
-* [ ] Identify stakeholders and project liaison at client organisation
-
-### General project management
-* [ ] Collect contact details of all relevant client team members (emails, twitter, phone, mobile, etc) and enter them into Phone / Gmail contacts
-* [ ] Record project objectives to support strategic goals
-* [ ] Back-cast from objectives to a Theory of Change
-* [ ] Use ToC to test as many project Assumptions as possible
-* [ ] Prepare project charter to scope project and get authorisation to proceed
-* [ ] Duplicate & Populate Compliance Template
-* [ ] Duplicate & populate Monitoring & Evaluation plan template
-* [ ] Commit to deliver V1.0 Backlog and as many Stretch Goals as possible
-
-### Budget details
-* [ ] Determine approximate project budget and timeline
-* [ ] Determine approximate ongoing hosting budget and requirements
 
 ### Set up development environment
 * [ ] Verify client domain name(s) are registered and working
@@ -198,8 +194,8 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Test site navigation menu with Users
 
 ### User and site journeys and flows
-* [ ] Flowchart User Journeys to achieve User Goals for each Personae
-* [ ] Test User Journey map with
+* [ ] Flowchart User Journeys to achieve User Goals for each Personae (use Eight Shapes Unify framework)
+* [ ] Test User Journey map
 
 ### Interface and layout
 * [ ] Duplicate & populate Wireframe Layout List Template 1
@@ -269,6 +265,8 @@ We record tasks in Harvest under the following categories. Where possible, these
 ### Save content types into Features
 
 ### Admin configuration
+
+* [ ] Define which html tags are stripped before publication in /admin/config/content/formats/wysiwyg_editor
 
 ### Site notifications and mails
 * [ ] Rewrite all admin site notification emails to be clear and usable
@@ -421,6 +419,10 @@ See http://a11yproject.com/checklist.html
 * [ ] Site tested extensively on Android (Firefox, Chrome)
 * [ ] Site tested extensively on iOS iPad (Chrome, Safari)
 * [ ] Site tested extensively on iOS iPhone (Chrome, Safari)
+
+### Flight-check tests
+* [ ] Test that all file download links do not carry the test/dev server URLs
+* [ ]
 
 ### Remote testing
 * [ ] Prepare Live- site before inviting user testing group into test site:
