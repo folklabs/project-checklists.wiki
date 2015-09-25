@@ -371,11 +371,11 @@ Generate individual templates for every unique page.
 * [ ] Submit XML sitemap to Google
 * [ ] Authenticate with Bing
 * [ ] Submit XML sitemap to Bing
-* [ ] Check for broken links. [W3C Link Checker](validator.w3.org—checklink) <http://validator.w3.org/checklink)>
 * [ ] Track the site with Google Analytics
 
 ### Tools
-* www.amazeelabs.com—drupal-seo-checklist-2013 <http://www.amazeelabs.com/en/blog/drupal-seo-checklist-2013>
+* [ ] Check for broken links. [W3C Link Checker](validator.w3.org—checklink) <http://validator.w3.org/checklink)>
+* Use Amazee Labs [SEO Checklist tool](www.amazeelabs.com—drupal-seo-checklist-2013)
 
 ### Launch-specific content
 * [ ] Draft and publish a Press release and site page about new site launch
