@@ -176,6 +176,7 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Assign User Scenarios or Key User Goals & Tasks to relevant Personae
 
 ### Page tables
+https://www.chapterthree.com/blog/using-page-tables-deliver-meaningful-design
 * Page (or template) Title
 * Page Goals (Business Goals)
 * Primary Audience
