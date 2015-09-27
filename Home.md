@@ -175,6 +175,15 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Create matrix of user roles and permissions
 * [ ] Assign User Scenarios or Key User Goals & Tasks to relevant Personae
 
+### Page tables
+* Page (or template) Title
+* Page Goals (Business Goals)
+* Primary Audience
+* Secondary Audience
+* Content Elements (buckets chunks)
+* Calls to Action
+* Message Focus
+* Mobile Priority
 
 ### Information Architecture
 * [ ] Define Site sections as Contexts and Spaces
