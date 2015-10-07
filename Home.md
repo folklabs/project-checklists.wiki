@@ -165,6 +165,7 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Combine User Stories to define all User Journeys
 
 * [ ] Develop Content Requirements with examples
+* [ ] Analyse overlaps between content types to rationalise them down to minimum required
 * [ ] Define Technical Requirements & Minimum System Requirements for your users
 * [ ] Create content migration instructions
 * [ ] Hold Folk Labs meeting to agree on what can actually be built
@@ -174,7 +175,6 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Define the minimum number of User Personae based on new or existing customers
 * [ ] Create matrix of user roles and permissions
 * [ ] Assign User Scenarios or Key User Goals & Tasks to relevant Personae
-
 
 ### Information Architecture
 * [ ] Define Site sections as Contexts and Spaces
@@ -192,6 +192,9 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Run a Card Sort with Users to test assumptions on Organisation Schemes
 * [ ] Mockup site navigation in a sitemap
 * [ ] Test site navigation menu with Users
+
+### Page Tables
+* [ ] Populate [Page Tables template](https://docs.google.com/document/d/1NmW5xT8jcm0MmHW_Tw1yap9f6FXaeCVlNplH9zc5YCI/edit#)
 
 ### User and site journeys and flows
 * [ ] Flowchart User Journeys to achieve User Goals for each Personae (use Eight Shapes Unify framework)
@@ -238,7 +241,6 @@ We record tasks in Harvest under the following categories. Where possible, these
 
 # Functional implementation
 
-### Development
 
 ### Basic site configuration
 * [ ] Set up shared Dev- instance on Pantheon
@@ -250,23 +252,39 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Install and configure theme
 * [ ] Configure .info file
 
-### Build out all content types
+### Content types
 * [ ] Use content type analysis to create content types
-* [ ] Identify key shared fields
+* [ ] Identify key shared fields across all content types
+* [ ] Configure Display Suite field displays
+* [ ] Configure all display modes and add new ones if necessary
+
+
+### Blocks
+
+### Context
+
+### Display Suite
+
+### Field collections
+
+### File types
+
+### Menus
+
+### Views
 
 ### Build node edit forms
 * [ ] Group related fields together into vertical tabs
 
 ### Build all basic Views pages, blocks and other View types
 
-### Set up all taxonomies
+
+### Features
+
+### Taxonomy
 * [ ] Decide whether to use multiple vocabularies or one hierarchical vocabulary
+* [ ] Use Taxonomy Manager to create Vocabularies and Terms and set relationships
 
-### Save content types into Features
-
-### Admin configuration
-
-* [ ] Define which html tags are stripped before publication in /admin/config/content/formats/wysiwyg_editor
 
 ### Site notifications and mails
 * [ ] Rewrite all admin site notification emails to be clear and usable
@@ -274,15 +292,30 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Configure Mandrill or MailChimp to run batch email sending or other mail server
 * [ ] Draft text for all site emails and notifications
 
+### Admin configuration
+
+* [ ] Configure Contact form(s) with correct email addresses
+
+* [ ] Define which html tags are stripped before publication in /admin/config/content/formats/wysiwyg_editor
+
+* [ ] Configure admin dashboard views
+
 ### Rules
 
 ### Feeds
 
 ### Flags
 
-### Admin dashboard views
 
-### Contexts and Spaces
+### PathAuto
+
+### Spaces
+
+### Fences
+
+### Contexts
+* [ ] Set URL path structures for node pages and views pages
+* [ ] Check all URL paths are consistent to the URL plan in Site Planning
 
 * [ ] Install release candidate for capacity testing, performance tuning and to solicit user feedback
 * [ ] Transfer code, files and database to web host
@@ -297,6 +330,134 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Define mail rules and flows
 * [ ]
 
+### ACCOUNT SETTINGS
+* Configure default behavior of users
+* Registration requirements
+* E-mails
+* Fields
+* User pictures
+* CAPTCHA: Administer how and where CAPTCHAs are used
+* HONEYPOT: Install and configure Honeypot module
+* MOLLUM: Install and configure Mollum
+* Comment Notify
+* Configure settings for e-mails about new comments
+* IP address blocking
+
+### CONTENT AUTHORING
+Configure autosave settings
+Diff settings
+Administer flood control settings for email contact forms
+Configuration for the Entity Quote module
+Configuration for API Geocoder keys
+Configure Honeypot spam prevention
+Link checker - Configure the content types that should be checked for broken links
+Manage Linkit profiles
+Configure how Mollom moderates user-submitted content
+Configure settings for scheduled publishing and unpublishing
+Configure how content input by users is filtered
+Wysiwyg profiles
+Configure client-side editors
+
+### DATE API
+Calendar administration
+Configure the Date Popup settings
+
+### MEDIA
+File system
+Tell Drupal where to store uploaded files and how they are accessed.
+File settings
+Configure allowed file extensions, default alt and title sources, and the file upload wizard.
+Image styles
+Configure styles that can be used for resizing or adjusting images on display.
+Media browser settings
+Configure the behavior and display of the media browser.
+Video Embed Styles
+Administer Video Embed Field's video styles.
+Image toolkit
+Choose which image toolkit to use if you have installed optional toolkits.
+
+### SEARCH AND METADATA
+URL aliases
+Change your site's URL paths by aliasing them.
+Metatag
+Configure Metatag defaults.
+Search API
+Create and configure search engines.
+Site map
+Control what should be displayed on the site map.
+URL redirects
+Redirect users from one URL to another.
+XML sitemap
+Configure your site's XML sitemaps to help search engines find and index pages on your site.
+Clean URLs
+Enable or disable clean URLs for your site.
+
+### REGIONAL AND LANGUAGE
+Regional settings
+Settings for the site's default time zone and country.
+Date and time
+Configure display formats for date and time.
+
+### ADMINISTRATION
+Adminimal menu
+Adjust adminimal menu settings.
+Administration menu
+Adjust administration menu settings.
+
+### SYSTEM
+Site information
+Change site name, e-mail address, slogan, default front page, and number of posts per page, error pages.
+Actions
+Manage the actions defined for your site.
+EU Cookie Compliance
+Make your website compliant with the EU Directive on Privacy and Electronic Communications.
+Google Analytics
+Configure tracking behavior to get insights into your website traffic and marketing effectiveness.
+Google Analytics Counter
+Configure Google Analytics Counter module
+Lexicon Settings
+Configure the Lexicon module settings.
+LoginToboggan
+Set up custom login options like instant login, login redirects, pre-authorized validation roles, etc.
+Mail System
+Configure per-module Mail System settings.
+SMTP Authentication Support
+Allow for site emails to be sent through an SMTP server of your choice.
+Cron
+Manage automatic site maintenance tasks.
+
+### USER INTERFACE
+Forward
+Configure settings for forward module.
+Module filter
+Configure how the modules page looks and acts.
+Shortcuts
+Add and modify shortcut sets.
+Super Login
+Configure improvements to the Drupal login page.
+
+### DEVELOPMENT
+Performance
+Enable or disable page caching for anonymous users and set CSS and JS bandwidth optimization options.
+Logging and errors
+Settings for logging and alerts modules. Various modules can route Drupal's system events to different destinations, such as syslog, database, email, etc.
+Maintenance mode
+Take the site offline for maintenance or bring it back online.
+jQuery update
+Configure settings related to the jQuery upgrade, the library path and compression.
+Strongarm
+Manage Drupal variable settings that have been strongarmed.
+
+### WEB SERVICES
+Follow
+Configure the site-wide web service follow links.
+RSS publishing
+Configure the site description, the number of items per feed and whether feeds should be titles/teasers/full-text.
+Service Links
+Control which and where service links should be active.
+
+### SECURITY
+
 ***
 
 
@@ -304,6 +465,8 @@ We record tasks in Harvest under the following categories. Where possible, these
 
 # Theming
 
+### Configure basic Theme settings
+* [ ]
 
 ### Configure file structure
 * [ ] Sketch out component classes in SASS files
