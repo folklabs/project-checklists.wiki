@@ -176,6 +176,17 @@ We record tasks in Harvest under the following categories. Where possible, these
 * [ ] Create matrix of user roles and permissions
 * [ ] Assign User Scenarios or Key User Goals & Tasks to relevant Personae
 
+### Page tables
+https://www.chapterthree.com/blog/using-page-tables-deliver-meaningful-design
+* Page (or template) Title
+* Page Goals (Business Goals)
+* Primary Audience
+* Secondary Audience
+* Content Elements (buckets chunks)
+* Calls to Action
+* Message Focus
+* Mobile Priority
+
 ### Information Architecture
 * [ ] Define Site sections as Contexts and Spaces
 * [ ] Define Content Type and View requirements
@@ -278,13 +289,16 @@ We record tasks in Harvest under the following categories. Where possible, these
 
 ### Build all basic Views pages, blocks and other View types
 
+### Set up all taxonomies
+* [ ] Decide whether to use multiple vocabularies or one hierarchical vocabulary
 
-### Features
+### Save content types into Features
 
 ### Taxonomy
 * [ ] Decide whether to use multiple vocabularies or one hierarchical vocabulary
 * [ ] Use Taxonomy Manager to create Vocabularies and Terms and set relationships
 
+* [ ] Define which html tags are stripped before publication in /admin/config/content/formats/wysiwyg_editor
 
 ### Site notifications and mails
 * [ ] Rewrite all admin site notification emails to be clear and usable
@@ -306,8 +320,9 @@ We record tasks in Harvest under the following categories. Where possible, these
 
 ### Flags
 
+### Admin dashboard views
 
-### PathAuto
+### Contexts and Spaces
 
 ### Spaces
 
