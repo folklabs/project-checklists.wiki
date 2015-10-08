@@ -70,6 +70,8 @@ All configuration relating to users and profiles
 * [Paste Format](https://www.drupal.org/project/pasteformat)
 * [Paragraphs](https://www.drupal.org/project/paragraphs)
 
+* TODO: Add @Mention module and Markdown authoring module
+
 
 ### Images and media
 * [Insert](
