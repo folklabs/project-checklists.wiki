@@ -612,55 +612,6 @@ See http://a11yproject.com/checklist.html
 
 
 
-# Dev-Ops and Site Launch
-
-### Training
-* [ ] Provide site management and admin training to admin team
-* [ ] Create tutorial videos
-
-### System management
-* [ ] Review https://docs.acquia.com/articles/pre-launch-check-list
-* [ ] Subscribe to Pantheon
-* [ ] Remove development modules
-  * Views UI module
-  * Devel modules
-  * Masquerade
-
-
-### Content
-* [ ] Set all completed content to Published
-* [ ] Set Featured and Pinned flags on appropriate content
-
-### Domain
-* [ ] Allow at least 48 hours for changes to propagate across the web
-* [ ] Ensure name servers are correct for the DNS configuration
-* [ ] Update the A and CNAME records in the DNS configuration as required
-* [ ] Set URL redirections in .htaccess
-
-### Server configuration
-* [ ] Mothball old site
-* [ ] Check cron runs are configured to occur at correct frequency
-
-### Email
-* [ ] Check correct email addresses are set in `admin/structure/contact` for site emails
-* [ ] Enable social sharing widgets
-* [ ] Integrate Twitter account into site
-
-### After going live
-* [ ] On Pantheon, check dev and test sites are password protected
-* [ ] Check no live cached content refers back to dev/test
-
-### Security
-* [ ] Update Mollom keys
-* [ ] Delete all data from previous hosting company servers
-* [ ] Shut down previous hosting company accounts
-* [ ] Arrange for refund of any pre-paid hosting services with old hosting company
-
-
-### Project management
-* [ ] Duplicate Folk Labs After-care survey template & submit to client
-* [ ] Obtain client approval sign-off for final completed Dev- site
-* [ ] Agree maintenance contract and terms, payments etc
 
 ***
 
