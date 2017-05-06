@@ -559,66 +559,10 @@ Generate individual templates for every unique page.
 * [ ] Draft and publish a Press release and site page about new site launch
 * [ ] Draft then queue-up Facebook and Twitter posts promoting the new launch
 
-***
-
-
-
-
-# Accessibility testing
-
-### ARIA Landmarks
-See http://a11yproject.com/checklist.html
-* [ ] ARIA Landmarks set up correctly for banner, navigation, main, article, aside ("complementary"), footer ("contentinfo"), meta info, copyright, company info, etc, form role="search", Language Attribute, etc
-* [ ] Language attribute declared on HTML element
-* [ ] Specify a language with the lang attribute on the <html> element.
-* [ ] Document Outline
-* [ ] Use semantic headings and structure
-* [ ] Links have :focus state
-* [ ] Links are recognizable (underlined)
-* [ ] Images have appropriate alt text (see: http://a11yproject.com/posts/alt-text)
-* [ ] Javascript is unobtrusive (no inline scripting)
-* [ ] Alternatives provided for users without Javascript enabled
-* [ ] Tab order of forms follows logical pattern
-* [ ] Associated label for all form controls (e.g. input, select etc.)
-* [ ] Placeholder attributes are NOT being used in place of label tags
-* [ ] Form elements grouped with fieldsets
-* [ ] Fieldsets described with legend (esp. for Radio buttons and Checkbox groups)
-* [ ] Transcriptions of video and audio media assets
-* [ ] Site tested using a screen reader only
-* [ ] Site tested using keyboard only
-
-
-
-
-# Testing
-* [ ] Site tested extensively on Windows (Internet Explorer, Chrome, Firefox
-* [ ] Site tested extensively on Ubuntu (Firefox, Chrome)
-* [ ] Site tested extensively on Mac (Firefox, Chrome, Safari)
-* [ ] Site tested extensively on Android (Firefox, Chrome)
-* [ ] Site tested extensively on iOS iPad (Chrome, Safari)
-* [ ] Site tested extensively on iOS iPhone (Chrome, Safari)
-
-### Flight-check tests
-* [ ] Test that all file download links do not carry the test/dev server URLs
-* [ ]
-
-### Remote testing
-* [ ] Prepare Live- site before inviting user testing group into test site:
-* [ ] Check is site name and email correct?
-* [ ] Is email configuration setup?
-* [ ] Are typical performance and caching options enabled?
-* [ ] Draft then send test email out to user group
-* [ ]
-
-
-
-
-***
-
-
-
-
 # Documentation
+
+* [ ] @djwesto to add section here on writing user help documentation
+* [ ] @pmackay to add section here on writing technical documentation
 
 ***
 
